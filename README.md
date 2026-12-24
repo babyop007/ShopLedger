@@ -27,4 +27,3 @@ Regression before/after: ticket 1 0/10 → 10/10; ticket 2 2/10 → 10/10; ticke
 ## Source and evidence
 Official workshop slides: https://codex-workshop-jayan.radiantbuffalo1.chatgpt.site/
 Official code: https://github.com/JayanGupta/ShopLedger
-

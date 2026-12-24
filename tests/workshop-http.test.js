@@ -38,4 +38,3 @@ test('HTTP integration: invoice, GST, chronological orders and numeric Khata set
   assert.equal(bad.status,400); assert.equal(fixture.customers.find(x=>x.id===1).totalSettled,1700);
   assert.deepEqual(fs.readFileSync(dbFile),source);
 });
-
