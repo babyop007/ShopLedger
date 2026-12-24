@@ -6,4 +6,3 @@
 - For state-changing HTTP tests copy the fixture/project to a disposable directory; do not mutate checked-in data/db.json.
 - Maintain existing endpoints and response shape. Run combined tests and inspect git diff; report any unverified assumptions.
 - Keep all three ticket scopes independently reviewable. No remote push or submission without approval.
-

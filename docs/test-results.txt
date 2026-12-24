@@ -1,0 +1,202 @@
+TAP version 13
+# Subtest: all eight seed invoices match recorded checkout totals and GST
+ok 1 - all eight seed invoices match recorded checkout totals and GST
+  ---
+  duration_ms: 4.4309
+  type: 'test'
+  ...
+# Subtest: SAVE10 on order 1002 is pre-tax and GST is on discounted lines
+ok 2 - SAVE10 on order 1002 is pre-tax and GST is on discounted lines
+  ---
+  duration_ms: 3.8685
+  type: 'test'
+  ...
+# Subtest: SAVE10 cap is respected on order 1004
+ok 3 - SAVE10 cap is respected on order 1004
+  ---
+  duration_ms: 1.3064
+  type: 'test'
+  ...
+# Subtest: mixed HSN GST slabs for 1001 and 1007, unchanged 18% order 1008
+ok 4 - mixed HSN GST slabs for 1001 and 1007, unchanged 18% order 1008
+  ---
+  duration_ms: 0.9915
+  type: 'test'
+  ...
+# Subtest: flat coupon is apportioned before mixed-slab GST
+ok 5 - flat coupon is apportioned before mixed-slab GST
+  ---
+  duration_ms: 1.5739
+  type: 'test'
+  ...
+# Subtest: invoice uses checkout rules for invalid, expired, and below-minimum coupons
+ok 6 - invoice uses checkout rules for invalid, expired, and below-minimum coupons
+  ---
+  duration_ms: 1.3265
+  type: 'test'
+  ...
+# Subtest: explicit GST rate zero, decimal rate, fallback, and normalized coupon
+ok 7 - explicit GST rate zero, decimal rate, fallback, and normalized coupon
+  ---
+  duration_ms: 1.0935
+  type: 'test'
+  ...
+# Subtest: invoice HTML displays the reconciled total and only warns about real differences
+ok 8 - invoice HTML displays the reconciled total and only warns about real differences
+  ---
+  duration_ms: 2
+  type: 'test'
+  ...
+# Subtest: GST audit reconciles eight orders with zero mismatches/delta
+ok 9 - GST audit reconciles eight orders with zero mismatches/delta
+  ---
+  duration_ms: 1.9706
+  type: 'test'
+  ...
+# Subtest: invoice is non-mutating and empty orders do not generate charges
+ok 10 - invoice is non-mutating and empty orders do not generate charges
+  ---
+  duration_ms: 1.7935
+  type: 'test'
+  ...
+# Subtest: order history sorts all eight seeded orders chronologically, newest first
+ok 11 - order history sorts all eight seeded orders chronologically, newest first
+  ---
+  duration_ms: 13.6503
+  type: 'test'
+  ...
+# Subtest: date picker January filter excludes unrelated months and includes bounds
+ok 12 - date picker January filter excludes unrelated months and includes bounds
+  ---
+  duration_ms: 2.0056
+  type: 'test'
+  ...
+# Subtest: range spans year and month boundaries using either date notation
+ok 13 - range spans year and month boundaries using either date notation
+  ---
+  duration_ms: 2.1151
+  type: 'test'
+  ...
+# Subtest: search and status remain compatible with inclusive date filtering
+ok 14 - search and status remain compatible with inclusive date filtering
+  ---
+  duration_ms: 4.2585
+  type: 'test'
+  ...
+# Subtest: fiscal year remains Apr-Mar for both input formats
+ok 15 - fiscal year remains Apr-Mar for both input formats
+  ---
+  duration_ms: 0.9279
+  type: 'test'
+  ...
+# Subtest: string payment adds arithmetically, records numeric receipts, and updates balance
+ok 16 - string payment adds arithmetically, records numeric receipts, and updates balance
+  ---
+  duration_ms: 6.0298
+  type: 'test'
+  ...
+# Subtest: decimal and repeated settlements retain numeric money totals
+ok 17 - decimal and repeated settlements retain numeric money totals
+  ---
+  duration_ms: 5.1392
+  type: 'test'
+  ...
+# Subtest: missing legacy totalSettled starts from zero
+ok 18 - missing legacy totalSettled starts from zero
+  ---
+  duration_ms: 2.8946
+  type: 'test'
+  ...
+# Subtest: invalid, missing and non-positive settlement input never mutates data
+ok 19 - invalid, missing and non-positive settlement input never mutates data
+  ---
+  duration_ms: 25.8739
+  type: 'test'
+  ...
+# Subtest: unknown settlement customer does not mutate data
+ok 20 - unknown settlement customer does not mutate data
+  ---
+  duration_ms: 3.1905
+  type: 'test'
+  ...
+# Subtest: ShopLedger HTTP: last sellable checkout, restore pending cancellation, reject duplicate cancellation
+ok 21 - ShopLedger HTTP: last sellable checkout, restore pending cancellation, reject duplicate cancellation
+  ---
+  duration_ms: 3940.6858
+  type: 'test'
+  ...
+# Subtest: last sellable ghee can be ordered (physical 1, reserved 0)
+ok 22 - last sellable ghee can be ordered (physical 1, reserved 0)
+  ---
+  duration_ms: 14.2634
+  type: 'test'
+  ...
+# Subtest: quantity equal to stock minus wholesale reservations succeeds without using holds
+ok 23 - quantity equal to stock minus wholesale reservations succeeds without using holds
+  ---
+  duration_ms: 4.4013
+  type: 'test'
+  ...
+# Subtest: over-sellable demand, zero stock, and unknown ID are refused without mutation
+ok 24 - over-sellable demand, zero stock, and unknown ID are refused without mutation
+  ---
+  duration_ms: 2.3578
+  type: 'test'
+  ...
+# Subtest: duplicate lines of same product share sellable capacity
+ok 25 - duplicate lines of same product share sellable capacity
+  ---
+  duration_ms: 1.7415
+  type: 'test'
+  ...
+# Subtest: cancel existing order \#1002 restores exactly the physical stock quantities, keeps holds
+ok 26 - cancel existing order \#1002 restores exactly the physical stock quantities, keeps holds
+  ---
+  duration_ms: 5.3323
+  type: 'test'
+  ...
+# Subtest: reserve then cancel returns sellable and physical stock to original, with no hold changes
+ok 27 - reserve then cancel returns sellable and physical stock to original, with no hold changes
+  ---
+  duration_ms: 2.678
+  type: 'test'
+  ...
+# Subtest: legacy productId cancellation restores physical stock and never reduces reservations
+ok 28 - legacy productId cancellation restores physical stock and never reduces reservations
+  ---
+  duration_ms: 1.2369
+  type: 'test'
+  ...
+# Subtest: first Khata cancellation restores stock and reverses debit; second cancellation is inert
+ok 29 - first Khata cancellation restores stock and reverses debit; second cancellation is inert
+  ---
+  duration_ms: 2.5306
+  type: 'test'
+  ...
+# Subtest: unknown order does not mutate database
+ok 30 - unknown order does not mutate database
+  ---
+  duration_ms: 4.1221
+  type: 'test'
+  ...
+# Subtest: slide reproduction: pending order \#1007 restores both line quantities with holds intact
+ok 31 - slide reproduction: pending order \#1007 restores both line quantities with holds intact
+  ---
+  duration_ms: 5.6061
+  type: 'test'
+  ...
+# Subtest: HTTP integration: invoice, GST, chronological orders and numeric Khata settlement
+ok 32 - HTTP integration: invoice, GST, chronological orders and numeric Khata settlement
+  ---
+  duration_ms: 469.5951
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4220.7905
